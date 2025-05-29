@@ -5,11 +5,11 @@ on: [push, workflow_dispatch]
 
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
-  RESOURCE-GROUP: rg-eshoponweb-29may25
-  LOCATION: eastus
+  RESOURCE-GROUP: rg-eshoponweb-29may253
+  LOCATION: east us
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: e7f5af54-7e76-47ae-bb9b-703ddaa66f13
-  WEBAPP-NAME: eshoponweb-webapp-29may25
+  WEBAPP-NAME: eshoponweb-webapp-29may253
 
 
 jobs:
